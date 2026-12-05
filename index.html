@@ -106,14 +106,12 @@
   .hr .bar i{display:block;height:100%;border-radius:3px;background:var(--cream);}
 
   /* about */
-  .about-grid{margin-top:48px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:72px;align-items:start;}
+  .about-grid{margin-top:48px;max-width:760px;}
   .bio p{font-family:var(--serif);font-size:21px;line-height:1.65;color:var(--navy);}
   .bio p + p{margin-top:22px;}
-  .skills{margin:6px 0 0;}
-  .skills div{padding:16px 0;border-top:1px solid var(--cream-line);}
-  .skills div:last-child{border-bottom:1px solid var(--cream-line);}
-  .skills dt{font-size:14px;font-weight:600;color:var(--navy);}
-  .skills dd{margin:4px 0 0;font-size:15.5px;}
+  .skills{margin:52px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 64px;}
+  .skills dt{font-size:13px;font-weight:500;color:var(--navy-mist);}
+  .skills dd{margin:4px 0 0;font-size:16.5px;color:var(--navy);}
 
   /* contact */
   .contact{background:var(--cream);border-top:0;}
@@ -135,6 +133,7 @@
     .shots{padding:32px 18px 28px;gap:14px;}
     .fig{padding:28px 24px;height:auto;min-height:220px;}
     .bio p{font-size:19px;}
+    .skills{margin-top:40px;grid-template-columns:1fr;gap:18px;}
     .btn{padding:11px 18px;}
     .wordmark{font-size:18px;}
     .nav ul{gap:16px;}
