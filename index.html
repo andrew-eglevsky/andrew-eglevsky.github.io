@@ -117,6 +117,25 @@
   .quad .plate figure + figure{margin-top:42px;}
   .quad .plate figcaption{display:none;}
   .quad .more{margin-top:auto;padding-top:28px;align-items:center;}
+  .soon{display:inline-block;padding:13px 28px;border:1px solid var(--forest-mist);color:var(--forest-soft);font-size:14px;letter-spacing:.04em;}
+  .nfl{width:100%;max-width:330px;margin:0 auto;}
+  .nfl-title{margin-bottom:6px;color:var(--ivory);font-size:13.5px;font-weight:500;}
+  .nfl-row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;}
+  .nfl-row + .nfl-row{border-top:1px solid rgba(243,241,234,.12);}
+  .nfl-team{color:var(--ivory);font-size:15px;}
+  .nfl-team small{margin-left:7px;color:var(--panel-mute);font-size:11px;}
+  .nfl-pts{font-family:var(--serif);font-weight:500;font-size:34px;line-height:1;color:var(--ivory);}
+  .nfl-pts.lo{color:var(--panel-mute);}
+  .nfl-win{display:flex;justify-content:space-between;margin:14px 0 8px;font-size:12.5px;color:var(--panel-mute);}
+  .nfl-win b{font-weight:500;color:var(--sage);}
+  .nfl-bar{height:5px;border-radius:3px;overflow:hidden;background:rgba(243,241,234,.14);}
+  .nfl-bar i{display:block;height:100%;background:var(--sage);}
+  .house{width:100%;max-width:300px;margin:0 auto;}
+  .house svg{display:block;width:100%;height:auto;}
+  .house .ln{fill:none;stroke:var(--sage);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+  .house .thin{stroke-width:1.2;opacity:.7;}
+  .house .win{fill:rgba(160,173,148,.16);}
+  .house .knob{fill:var(--sage);}
   .mm-badge,.mm-prob{font-family:var(--serif);font-weight:500;} .mm-prob{font-size:30px;}
 
   .about{background:var(--paper);border-top:1px solid var(--stone);border-bottom:1px solid var(--stone);}
@@ -223,6 +242,33 @@
           <p class="desc">Ranks every hitter in today's MLB starting lineups by how likely they are to hit a home run, combining season power, recent form, the opposing pitcher, bullpen strength and ballpark conditions.</p>
           <p class="built">Built with Python, Streamlit, pandas and Statcast</p>
           <div class="more"><a href="https://eglevsky-hr-predictor.streamlit.app" target="_blank" rel="noopener noreferrer" class="btn">Open the App</a><a href="https://github.com/andrew-eglevsky/mlb-hr-predictor" target="_blank" rel="noopener noreferrer">View Source</a></div></div></article>
+      <article><div class="fig" role="img" aria-label="Illustration of a projected final score: Bills 27, Chiefs 23, with the Bills given a 62% chance to win"><div class="nfl">
+              <p class="nfl-title">Projected Final</p>
+              <div class="nfl-row"><span class="nfl-team">Bills<small>BUF</small></span><span class="nfl-pts">27</span></div>
+              <div class="nfl-row"><span class="nfl-team">Chiefs<small>KC</small></span><span class="nfl-pts lo">23</span></div>
+              <div class="nfl-win"><span>Bills win</span><b>62%</b></div>
+              <div class="nfl-bar"><i style="width:62%"></i></div>
+              <p class="fig-note">Illustrative Prediction</p>
+            </div></div><div class="caption"><h3>NFL Game Predictor</h3>
+          <p class="desc">Predicts the winner and final score of every NFL game each week, with each team's chance to win and each player's chance to score a touchdown.</p>
+          <p class="built">Built with Python, Streamlit, pandas, scikit-learn and nflverse data</p>
+          <div class="more"><span class="soon">Coming Soon</span></div></div></article>
+      <article><div class="fig" role="img" aria-label="Line drawing of a house"><div class="house">
+              <svg viewBox="0 0 260 180" aria-hidden="true">
+                <path class="ln" d="M14 166H246"/>
+                <path class="ln" d="M44 84V166H216V84"/>
+                <path class="ln" d="M24 96L130 22L236 96"/>
+                <path class="ln" d="M176 54V30H196V68"/>
+                <rect class="ln win" x="66" y="104" width="36" height="32"/>
+                <path class="ln thin" d="M84 104V136M66 120H102"/>
+                <rect class="ln win" x="158" y="104" width="36" height="32"/>
+                <path class="ln thin" d="M176 104V136M158 120H194"/>
+                <rect class="ln" x="114" y="114" width="32" height="52"/>
+                <circle class="knob" cx="139" cy="141" r="2.2"/>
+              </svg>
+            </div></div><div class="caption"><h3>House Improvement</h3>
+          <p class="desc">A site for planning and tracking home improvement projects.</p>
+          <div class="more"><span class="soon">Coming Soon</span></div></div></article>
     </div>
   </div></section>
 
