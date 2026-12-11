@@ -108,14 +108,15 @@
   .caption .built{margin-top:12px;font-size:14px;color:var(--forest-mist);}
   .caption .more{margin-top:28px;display:flex;justify-content:center;gap:28px;font-size:15px;}
   .fig{background:var(--panel);height:300px;padding:32px 40px;display:flex;align-items:center;}
-  .quad{margin-top:80px;display:grid;grid-template-columns:1fr 1fr;gap:96px 48px;align-items:start;}
-  .quad .caption{margin-top:32px;}
+  .quad{margin-top:80px;display:grid;grid-template-columns:1fr 1fr;gap:96px 48px;align-items:stretch;}
+  .quad > article{display:flex;flex-direction:column;}
+  .quad .caption{flex:1;display:flex;flex-direction:column;width:100%;max-width:none;margin:32px 0 0;}
   .quad h3{font-size:34px;}
-  .quad .plate{height:300px;padding:34px 32px 0;gap:22px;overflow:hidden;align-items:flex-start;}
+  .quad .plate{background:var(--panel);height:300px;padding:34px 32px 0;gap:22px;overflow:hidden;align-items:flex-start;}
   .quad .plate figure{width:36%;max-width:168px;}
   .quad .plate figure + figure{margin-top:42px;}
   .quad .plate figcaption{display:none;}
-  .quad .more{align-items:center;}
+  .quad .more{margin-top:auto;padding-top:28px;align-items:center;}
   .mm-badge,.mm-prob{font-family:var(--serif);font-weight:500;} .mm-prob{font-size:30px;}
 
   .about{background:var(--paper);border-top:1px solid var(--stone);border-bottom:1px solid var(--stone);}
@@ -194,8 +195,8 @@
               <div class="wtg-months"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span class="on">O</span><span class="on">N</span><span>D</span></div>
               <p class="fig-note">Illustrative Forecast</p>
             </div></div><div class="caption"><h3>When to Go</h3>
-          <p class="desc">Pick a national park and see the best month to visit. It forecasts 2027 crowds for more than 60 parks from National Park Service visit counts back to 1979, adds each month's typical high and rainy days, and outlines the months with good weather and the fewest extra visitors.</p>
-          <p class="built">Built with JavaScript, HTML and CSS, using ARIMA and exponential smoothing forecasts from National Park Service and NASA data</p>
+          <p class="desc">Pick a national park and see the best month to visit. It forecasts 2027 crowds from National Park Service visit counts back to 1979 and weighs each month's typical weather.</p>
+          <p class="built">Built with JavaScript, HTML and CSS, ARIMA and exponential smoothing</p>
           <div class="more"><a href="/when-to-go/" class="btn">Open When to Go</a></div></div></article>
       <article><div class="fig" role="img" aria-label="Illustration of a matchup prediction: Duke 71%, Kentucky 29%"><div class="mm">
               <div class="mm-teams">
