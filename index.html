@@ -150,7 +150,9 @@
   .house .knob{fill:var(--sage);}
   .mm-badge,.mm-prob{font-family:var(--serif);font-weight:500;} .mm-prob{font-size:30px;}
 
-  .about{background:var(--paper);border-top:1px solid var(--stone);border-bottom:1px solid var(--stone);}
+  /* Each section has its own shade: ivory top, lighter Projects, sage About, forest-green Let's Talk */
+  #projects{background:var(--paper);}
+  .about{background:#E5E9DF;border-top:1px solid #D5DBCD;border-bottom:1px solid #D5DBCD;}
   .bio{max-width:760px;margin:56px auto 0;text-align:center;}
   .bio p{font-family:var(--serif);color:var(--forest);font-size:28px;line-height:1.45;}
   .bio p + p{margin-top:26px;}
@@ -164,7 +166,12 @@
   .contact{text-align:center;}
   .contact p{margin:20px auto 0;max-width:28em;font-size:18px;}
   .contact .links{margin-top:40px;}
-  footer{text-align:center;font-size:13px;color:var(--forest-mist);padding:0 0 40px;}
+  footer{text-align:center;font-size:13px;color:var(--panel-mute);background:var(--forest);padding:0 0 40px;}
+  .contact{background:var(--forest);}
+  .sec.contact > .wrap > h2{color:var(--ivory);}
+  .contact .btn{background:#3E5649;color:var(--ivory);border-color:#3E5649;}
+  .contact .btn:hover{background:#486153;border-color:#486153;}
+  .contact .btn:focus-visible{outline-color:var(--ivory);}
 
   @media (max-width:860px){
     .wrap{padding:0 24px;}
